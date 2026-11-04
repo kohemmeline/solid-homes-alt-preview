@@ -77,3 +77,14 @@ claims_guard.gsv(D)
 claims_guard.canon_all(D)
 # sitemap.xml from the served pages + robots.txt Sitemap line (keep permanently)
 claims_guard.sitemap(D)
+# Approved 'Balance units' sections (Emmeline, 4 Nov 2026): overrides/<slug>.balance.html inserted before the Location section; idempotent (keep permanently)
+def balance_units(D):
+    for bf in glob.glob(D+'/overrides/*.balance.html'):
+        slug=os.path.basename(bf)[:-len('.balance.html')]; pf=f'{D}/{slug}/index.html'
+        if not os.path.exists(pf): continue
+        s=open(pf).read(); bh=open(bf).read().strip()
+        s=re.sub(r'(?s)<!--bal-->.*?<!--/bal-->','',s)
+        for k in ('<section id="s6"','<section class="sec dark room" id="tr-register"'):
+            if k in s: s=s.replace(k,'<!--bal-->'+bh+'<!--/bal-->'+k,1); break
+        open(pf,'w').write(s)
+balance_units(D)
