@@ -773,10 +773,12 @@
   {
    "slug": "orchard-boulevard",
    "name": "Orchard Boulevard",
-   "status": "GLS tender closed 29 Oct 2026 – award pending",
+   "status": "Land awarded 4 Nov 2026 to Intrepid Investments and TID Residential – launch date TBC",
    "preview": "TBC",
    "sort": "2028-02-02",
-   "kind": "Condo"
+   "kind": "Condo",
+   "update": "Update, 9 Nov 2026: URA awarded the Orchard Boulevard site on 4 Nov 2026 to the highest tenderer, Intrepid Investments Pte. Ltd. and TID Residential Pte. Ltd., for S$181,861,924 (S$18,890.82 per sq m of GFA, about S$1,755 psf ppr). Site area 3,438 sq m; maximum GFA 9,627 sq m; 99-year lease; residential. The tender drew five bids. Project name, unit count, launch date and prices have not been announced.",
+   "upd_src": "https://www.ura.gov.sg/news/media/pr26-77/"
   },
   {
    "slug": "east-coast-road",
