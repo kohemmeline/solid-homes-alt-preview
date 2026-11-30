@@ -8,7 +8,7 @@ from build import head,nav,foot,split_h,BASE,scrub_claims
 E=lambda s:html.escape(str(s),quote=True)
 DATA=json.load(open(f'{D}/launches/launches.json'))
 NEW,EX=DATA['new'],DATA['existing']
-TODAY='9 Nov 2026'; TODAY_ISO='2026-11-09'
+TODAY='30 Nov 2026'; TODAY_ISO='2026-11-30'
 ALL=sorted([dict(x,new=True) for x in NEW]+[dict(x,new=False) for x in EX],key=lambda x:x['sort'])
 UNITS=['1 Bedroom','2 Bedroom','3 Bedroom','4 Bedroom','5 Bedroom / Penthouse','Not sure yet']
 CSS=f'<link rel="stylesheet" href="{BASE}/launches.css">'

@@ -791,7 +791,7 @@
   {
    "slug": "de-souza-avenue",
    "name": "De Souza Avenue",
-   "status": "GLS confirmed list – tender pending",
+   "status": "Tender open (released 26 Nov 2026, closes 26 Jan 2027) – about 410 homes potential (URA)",
    "preview": "TBC",
    "sort": "2028-02-04",
    "kind": "Condo"
@@ -799,7 +799,7 @@
   {
    "slug": "tanjong-rhu-close",
    "name": "Tanjong Rhu Close",
-   "status": "GLS confirmed list – tender pending",
+   "status": "Tender open (released 26 Nov 2026, closes 2 Feb 2027) – about 505 homes potential (URA)",
    "preview": "TBC",
    "sort": "2028-02-05",
    "kind": "Condo"
@@ -823,10 +823,12 @@
   {
    "slug": "town-hall-link",
    "name": "Town Hall Link",
-   "status": "GLS confirmed list – tender pending",
+   "status": "Land awarded 24 Nov 2026 to CapitaLand Development, Far East Organization and Sing Holdings consortium – launch date TBC",
    "preview": "TBC",
    "sort": "2028-02-08",
-   "kind": "Condo"
+   "kind": "Condo",
+   "update": "Update, 30 Nov 2026: URA awarded the Town Hall Link white site on 24 Nov 2026 to the highest tenderer, Sunshine Avenue Pte. Ltd., Sunshine Tower 1 Pte. Ltd., Sunshine Tower 2 Pte. Ltd. and Sunshine Mall Pte. Ltd. (a CapitaLand Development, Far East Organization and Sing Holdings consortium, as reported by The Edge Singapore), for S$1,823,754,999 (S$9,797.81 per sq m of GFA, about S$910 psf ppr). The tender closed on 17 Nov 2026. Site GFA 186,139 sq m: at least 40,000 sq m of office, up to 1,200 private homes and 44,000 sq m of complementary uses. Project name, launch date and prices have not been announced. Where the older details below differ (site area, GFA, developer, launch month), this update prevails.",
+   "upd_src": "https://www.ura.gov.sg/news/media/pr26-83/"
   }
  ]
 }
