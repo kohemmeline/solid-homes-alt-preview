@@ -211,7 +211,17 @@ def canon_all(D):
 # Lists every served page as https://emmelinekoh.sg/<path>/ (apex, https, trailing slash); skips meta-refresh
 # stubs, noindex pages, 404, the GSC verification file and non-page dirs. Keeps existing lastmods; new or
 # touched pages get today's SGT date. Validates XML and keeps the Sitemap line in robots.txt.
+import datetime
 SKIP_DIRS={'assets','overrides','launches','node_modules','404'}
+def _git_lastmod(D,u):
+    import os,subprocess
+    rel=u[len(SITE):].strip('/'); p=(rel+'/' if rel else '')+'index.html'
+    if not os.path.isdir(os.path.join(D,'.git')) or not os.path.exists(os.path.join(D,p)): return None
+    try:
+        r=lambda *a: subprocess.run(['git','-C',D]+list(a),capture_output=True,text=True,timeout=30).stdout.strip()
+        if r('status','--porcelain','--',p): return (datetime.datetime.utcnow()+datetime.timedelta(hours=8)).strftime('%Y-%m-%d')
+        return r('log','-1','--format=%cs','--',p) or None
+    except Exception: return None
 def sitemap(D,touch=()):
     import os,datetime,xml.dom.minidom
     sm=os.path.join(D,'sitemap.xml'); old={}; order=[]
@@ -234,6 +244,8 @@ def sitemap(D,touch=()):
     out='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     for u in urls:
         d=today if (u in touch or u not in old) else old[u]
+        g=_git_lastmod(D,u)   # 10 Dec 2026 (approved SEO fix): real last-modified date = git last-commit date of the page file (today if uncommitted edits)
+        if g: d=g
         out+='<url><loc>%s</loc><lastmod>%s</lastmod></url>\n'%(u.replace('&','&amp;'),d)
     out+='</urlset>\n'
     xml.dom.minidom.parseString(out.encode())
