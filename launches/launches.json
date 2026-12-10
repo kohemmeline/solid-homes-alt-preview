@@ -17,7 +17,7 @@
    "mrt": "Woodlands South MRT (TE3), about a 5-minute walk (reported)",
    "award": "2025 (lease from 20 Aug 2025)",
    "extra": [
-    "Booking day reported as 16 Jan 2027."
+    "Booking day is 16 Jan 2027 (CDL, 9 Dec 2026)."
    ],
    "src": [
     [
@@ -76,7 +76,7 @@
    "preview": "16 Jan 2027",
    "sort": "2027-01-16",
    "location": "Chencharu Close, Yishun (District 27)",
-   "developer": "Evia, MCS Thomson, Gamuda and H108 consortium",
+   "developer": "consortium of Evia MCS Pte. Ltd., Gamuda (Singapore) Pte. Ltd. and H108 Pte. Ltd.",
    "bid": "S$1.01bn",
    "psf": "S$980",
    "units": "About 875",
@@ -720,14 +720,6 @@
   }
  ],
  "existing": [
-  {
-   "slug": "marina-collection",
-   "name": "The Marina Collection",
-   "status": "Preview 6–13 Nov 2026; booking 14 Nov (reported)",
-   "preview": "6 Nov 2026",
-   "sort": "2026-11-06",
-   "kind": "Condo"
-  },
   {
    "slug": "chuan-grove",
    "name": "One Chuan Grove",
