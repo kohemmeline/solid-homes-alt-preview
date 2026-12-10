@@ -186,6 +186,7 @@ def page_url(D,f):
 def canonical(s,url):
     if '<head' not in s: return s
     if re.search(r'(?i)<meta[^>]*http-equiv=["\']refresh',s) and re.search(r'(?i)rel=["\']canonical',s): return s
+    if re.search(r'(?i)<link[^>]*rel=["\']canonical["\'][^>]*data-keep',s): return s  # 11 Dec 2026: deliberate cross-canonical (duplicate guides)
     s=re.sub(r'(?i)\s*<link[^>]*rel=["\']canonical["\'][^>]*>','',s)
     tag='<link rel="canonical" href="%s">'%url
     if re.search(r'<meta name="viewport"[^>]*>',s): return re.sub(r'(<meta name="viewport"[^>]*>)',lambda m:m.group(1)+'\n'+tag,s,count=1)
