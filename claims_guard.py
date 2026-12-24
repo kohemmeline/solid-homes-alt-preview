@@ -5,6 +5,12 @@ Used by build.py (scrub_claims) and postprocess.py. Idempotent."""
 import re
 AP="(?:’|'|&#8217;|&rsquo;)"
 R=[
+ # Strategist -> Advisor (approved by Emmeline 25 Dec 2026)
+ (r'Asset Progression Strategist','Asset Progression Advisor'),
+ (r'Upgrade Strategist','Upgrade Advisor'),
+ (r'\bProperty Strategist\b','Property Advisor'),
+ (r'\bproperty strategist\b','property advisor'),
+ (r'(Why\s*(?:“|&#8220;|&ldquo;|")?)Strategist((?:”|&#8221;|&rdquo;|")?\s*and Not)',r'\1Advisor\2'),
  # bios
  (r'agent with (?:more than|over) 15 years of experience advising','agent advising'),
  (r'With (?:more than|over) 15 years in Singapore real estate, I'+AP+r've helped hundreds of families make property decisions',"I help families make property decisions"),
