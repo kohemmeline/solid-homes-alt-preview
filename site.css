@@ -344,3 +344,18 @@ a.card:hover,.dark a.card:hover{background:#e3dfd2;color:var(--oc-ink)}
 /* legal page */
 .pg--legal h1{font-weight:400;font-size:clamp(36px,5vw,64px);line-height:1.06;color:var(--oc-ink)}
 .pg--legal h2{font-weight:400;font-size:clamp(24px,2.6vw,32px);color:var(--oc-ink)}
+
+/* ===== Maisonfav v9 (preview, 25 Dec 2026): Checker v8 fixes ===== */
+/* two-part h2: first part in Olive & Clay Charcoal instead of old #1E1E1E */
+.light .dh .s,.dh .s{color:var(--oc-ink)}
+.dark:nth-of-type(4n) .dh .s{color:var(--oc-parch)}
+/* drop cap: no longer on the category / read-time label; on the first real body paragraph */
+.art-body .sec-in>p:first-of-type::first-letter{font-family:inherit;float:none;font-size:inherit;line-height:inherit;padding:0;color:inherit}
+.art-body .sec-in>.callout + p::first-letter,
+.art-body>#s1:not(:has(>.sec-in>.callout + p)) + #s2:has(>.sec-in>.sh + p)>.sec-in>.sh + p::first-letter,
+.art-body>#s1:not(:has(>.sec-in>.callout + p)) + #s2:not(:has(>.sec-in>.sh + p)) + #s3:has(>.sec-in>.sh + p)>.sec-in>.sh + p::first-letter,
+.art-body>#s1:not(:has(>.sec-in>.callout + p)) + #s2:not(:has(>.sec-in>.sh + p)) + #s3:not(:has(>.sec-in>.sh + p)) + #s4:has(>.sec-in>.sh + p)>.sec-in>.sh + p::first-letter{font-family:var(--oc-serif);float:left;font-size:4.2em;line-height:.85;padding:4px 10px 0 0;color:var(--oc-olive)}
+/* visible focus outline on calculator, hub search, gate and other fields */
+.pg input:focus-visible,.pg select:focus-visible,.pg textarea:focus-visible,.hub-search input:focus-visible,#ekc input:focus-visible,#ekc select:focus-visible,#ekc-gate input:focus-visible{outline:2px solid var(--oc-olive);outline-offset:2px}
+.dark:nth-of-type(4n) input:focus-visible,.dark:nth-of-type(4n) select:focus-visible,.dark:nth-of-type(4n) textarea:focus-visible{outline-color:var(--oc-parch)}
+.pg input[type=checkbox]:focus-visible,.pg input[type=radio]:focus-visible{outline-offset:2px}
