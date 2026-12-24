@@ -8,7 +8,7 @@ R=[
  # bios
  (r'agent with (?:more than|over) 15 years of experience advising','agent advising'),
  (r'With (?:more than|over) 15 years in Singapore real estate, I'+AP+r've helped hundreds of families make property decisions',"I help families make property decisions"),
- (r'I'+AP+r've been in Singapore real estate for (?:more than|over) 15 years\.',"I’ve been in Singapore real estate since 2004."),
+ (r'I'+AP+r've been in Singapore real estate for (?:more than|over) 15 years\.',"In Singapore real estate since 2004."),
  (r'(grounded in |through strategy, data and )15\+ years of experience',r'\1experience in Singapore real estate since 2004'),
  (r'\s*·\s*15\+ years(?=\s*<)',''),
  # chips / stat blocks / stat rows
