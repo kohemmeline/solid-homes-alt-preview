@@ -39,7 +39,8 @@ body{background:var(--oc-parch)}
 @media (max-width:560px){.phero{padding-top:96px}}
 
 /* headings + labels */
-.dh,.mega,blockquote,.card h3,.st b,.big,#ekc legend,.pg--legal h1,.pg--legal h2{font-family:var(--oc-serif)}
+.dh,.mega,blockquote,.st b,.big,#ekc legend,.pg--legal h1,.pg--legal h2{font-family:var(--oc-serif)}
+.card h3{font-family:var(--oc-serif)!important}
 .dh{line-height:1.06;letter-spacing:-.01em}
 h2.dh{font-size:clamp(32px,4.6vw,64px)}
 .dh .o,.mega .o,.light .dh .o,.dark .dh .o,.mega .o{-webkit-text-stroke:0 currentColor;color:inherit}
@@ -97,7 +98,8 @@ blockquote{border-left:2px solid var(--oc-clay);line-height:1.2}
 .dark:nth-of-type(4n) .st b{color:var(--oc-parch)}
 .st span{font-family:var(--oc-mono);letter-spacing:.14em}
 .kv div{border-bottom-color:var(--oc-line)}
-.kv dt{font-family:var(--oc-mono);opacity:.85}
+.kv dt{font-family:var(--oc-mono);opacity:1;color:var(--oc-muted)}
+.dark:nth-of-type(4n) .kv dt{color:#D9D6CC}
 
 /* cards */
 .card{background:var(--oc-parch);border:1px solid var(--oc-line);border-radius:4px;color:var(--oc-ink)}
