@@ -135,7 +135,8 @@ h2{font:400 clamp(38px,5.4vw,76px)/1.02 var(--serif);letter-spacing:-.02em;margi
 /* ---------- About ---------- */
 .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,6vw,96px);align-items:center}
 .about-photo{margin:0}
-.about-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+/* v8 photo swap: cream-suit portrait (450x960); frame matches the crop so head-to-waist with headroom stays in view */
+.about-photo img{width:100%;aspect-ratio:15/32;object-fit:cover;object-position:center top;border-radius:4px}
 .about-copy h2{margin-bottom:18px}
 .quote{font:400 italic clamp(24px,2.4vw,34px)/1.2 var(--serif);margin:0 0 22px;padding-left:18px;border-left:2px solid var(--clay)}
 .about-copy p{font-size:16.5px;line-height:1.75;color:#3b403a}
@@ -218,6 +219,7 @@ h2{font:400 clamp(38px,5.4vw,76px)/1.02 var(--serif);letter-spacing:-.02em;margi
   .proj .pn{font-size:clamp(34px,9vw,56px)}
   .hero-photo img{aspect-ratio:4/3}
 }
+@media (max-width:860px){.about-photo{max-width:340px}}
 @media (max-width:600px){
   :root{--navh:64px}
   .stickybar{transform:translateY(110%);transition:transform .25s}
