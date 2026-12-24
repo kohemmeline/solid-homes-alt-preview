@@ -202,3 +202,9 @@ a.card:hover,.dark a.card:hover{background:#e3dfd2;color:var(--oc-ink)}
 .pg input:focus-visible,.pg select:focus-visible,.pg textarea:focus-visible,.hub-search input:focus-visible,#ekc input:focus-visible,#ekc select:focus-visible,#ekc-gate input:focus-visible{outline:2px solid var(--oc-olive);outline-offset:2px}
 .dark:nth-of-type(4n) input:focus-visible,.dark:nth-of-type(4n) select:focus-visible,.dark:nth-of-type(4n) textarea:focus-visible{outline-color:var(--oc-parch)}
 .pg input[type=checkbox]:focus-visible,.pg input[type=radio]:focus-visible{outline-offset:2px}
+
+/* ===== Maisonfav v10c (preview, 25 Dec 2026): drop cap on the first real intro paragraph of each article =====
+   site.js adds .oc-drop to that paragraph (first body <p> after the Quick Answer callout that is not a table note,
+   a bold-only sub-heading, a legal note or a bullet line). Without JS, the v9 :has() rules above still apply. */
+.art-body.oc-drop-js p::first-letter{font-family:inherit!important;float:none!important;font-size:inherit!important;line-height:inherit!important;padding:0!important;color:inherit!important}
+.art-body.oc-drop-js p.oc-drop::first-letter{font-family:var(--oc-serif)!important;float:left!important;font-size:4.2em!important;line-height:.85!important;padding:4px 10px 0 0!important;color:var(--oc-olive)!important}
