@@ -52,9 +52,11 @@ body{margin:0;background:#1E1E1E;color:#F7F7F5;font:400 16px/1.6 Inter,system-ui
 .k-foot{background:#343D32;color:#F2EFE6cc;border-top:1px solid #A3A38D66;font-family:Inter,sans-serif}
 .k-fgrid img{height:48px}
 .k-foot a{color:#F2EFE6;opacity:.9}.k-foot a:hover{color:#F2EFE6;opacity:1;text-decoration:underline}
-.k-fh{font-family:'IBM Plex Mono',ui-monospace,monospace;color:#A3A38D;letter-spacing:.2em}
+.k-fh{font-family:'IBM Plex Mono',ui-monospace,monospace;color:#F2EFE6;letter-spacing:.2em}
 .k-cea,.k-disc,.k-rights,.k-prev{border-top-color:#A3A38D40}
 .k-cea{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.06em;color:#F2EFE6}
 .k-disc{color:#F2EFE6b3}
-.k-rights{color:#A3A38D}
+.k-rights{color:#F2EFE6}
 @media (max-width:560px){.k-brand img{height:36px}}
+/* v5: keep footer links that share one <li> (New Launches / Upcoming Launches) on separate lines */
+.k-foot li a{display:block}

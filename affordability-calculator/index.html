@@ -60,7 +60,7 @@
 <p>Rules based on MAS/IRAS/HDB as of <span id="asof"></span>.</p>
 <p><strong>Emmeline Koh, CEA R045542G, PropNex Realty Pte. Ltd., +65 8275 4135</strong></p></div>
 </div></div><div class="calc-disc"><div><p>This calculator is an estimate only for educational purposes. It does not constitute financial, legal or property advice, nor a loan offer. Actual eligibility depends on bank/HDB assessment, property valuation, credit score, CPF usage limits, lease remaining and prevailing MAS/HDB/IRAS rules. Confirm figures with your banker and Emmeline before committing.</p>
-<p>Rules based on MAS/IRAS/HDB as of <span id="asof"></span>.</p>
+<p>Rules based on MAS/IRAS/HDB as of <span id="asof2"></span>.</p>
 <p><strong>Emmeline Koh, CEA R045542G, PropNex Realty Pte. Ltd., +65 8275 4135</strong></p></div></div></div></section>
 <script>
 /* ===== AFFORDABILITY CONFIG =====
@@ -120,7 +120,7 @@ if(typeof module!=="undefined")module.exports={ekCalc:ekCalc,ekBSD:ekBSD};
 (function(){
 var EK_FORM_ID=4862; /* CF7 form ID — set once the lead form exists (staging) */
 var $=function(id){return document.getElementById(id)},f=function(n){return Math.round(n).toLocaleString("en-SG")};
-$("asof").textContent=EK_CONFIG.rulesAsOf;
+$("asof").textContent=EK_CONFIG.rulesAsOf;if($("asof2"))$("asof2").textContent=EK_CONFIG.rulesAsOf;
 function syncLP(){$("lp-wrap").hidden=$("type").value!=="HDB"}$("type").addEventListener("change",syncLP);syncLP();
 var last=null,summary="";
 $("ekc-in").addEventListener("submit",function(e){e.preventDefault();
