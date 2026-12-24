@@ -318,7 +318,7 @@
 - New Launch Condos Singapore 2026/2027 (page) | https://kohemmeline.github.io/solid-homes-alt-preview/new-launch-singapore/
 - Property Guides Singapore | EmmelineKoh.sg (page) | https://kohemmeline.github.io/solid-homes-alt-preview/property-guides/
 - Contact Emmeline Koh | Book a Consultation (page) | https://kohemmeline.github.io/solid-homes-alt-preview/contact-us/
-- About Emmeline Koh | Singapore Property Strategist (page) | https://kohemmeline.github.io/solid-homes-alt-preview/about-us/
+- About Emmeline Koh | Singapore Property Advisor (page) | https://kohemmeline.github.io/solid-homes-alt-preview/about-us/
 - Pinetree Hill — Strategic Analysis | EmmelineKoh.sg (page) | https://kohemmeline.github.io/solid-homes-alt-preview/pinetree-hill/
 - 15-Month Wait-Out Period for Private Property Owners Buying HDB Resale REMOVED (post) | https://kohemmeline.github.io/solid-homes-alt-preview/15-month-wait-out-period-removed-hdb-resale/
 - OCR vs CCR: Where Should You Be Looking in 2026? (post) | https://kohemmeline.github.io/solid-homes-alt-preview/ocr-vs-ccr-singapore/
