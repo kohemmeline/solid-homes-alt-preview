@@ -12,7 +12,7 @@ AGENT={"@context":"https://schema.org","@type":"RealEstateAgent","@id":S+"/#agen
  "name":"Emmeline Koh – PropNex Realty Pte. Ltd.","url":S+"/","telephone":"+6582754135",
  "email":"solidhomesbyemmeline@gmail.com","description":"Emmeline Koh – Your Trusted Singapore Property Advisor. In Singapore real estate since 2004.",
  "areaServed":{"@type":"Country","name":"Singapore"},
- "parentOrganization":{"@type":"Organization","name":"PropNex Realty Pte. Ltd.","identifier":"L3008022J"},
+ "parentOrganization":{"@type":"Organization","name":"PropNex Realty Pte. Ltd."},
  "sameAs":["https://www.linkedin.com/in/emmelinekoh","https://www.instagram.com/emmelinekoh","https://www.tiktok.com/@emmelinekoh"]}
 SRC='''<label>How did you find me? (optional)<select name="found-via"><option value="">Select</option><option>Google</option><option>ChatGPT / AI assistant</option><option>Instagram</option><option>TikTok</option><option>LinkedIn</option><option>PropertyGuru</option><option>Referral</option><option>Other</option></select></label>'''
 lm={}

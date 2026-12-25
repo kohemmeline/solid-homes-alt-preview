@@ -1,4 +1,17 @@
 #!/usr/bin/env python3
+# --- DO NOT RUN guard (added 25 Dec 2026 after Checker QA of v12-1) -------------------
+# build.py regenerates every page from the old WordPress crawl (/workspace/crawl) using the
+# pre-Maisonfav templates. Since v11 (25 Dec 2026) the live HTML is hand-maintained, so a run
+# would overwrite the Maisonfav design, and bring back removed duplicates and CEA numbers.
+# See DO-NOT-RUN.md.
+import os as _os, sys as _sys
+if __name__ == '__main__' and _os.environ.get('ALLOW_LEGACY_BUILD') != '1':
+    _sys.stderr.write('DO NOT RUN: generates pre-Maisonfav site; live HTML is hand-maintained since v11, see README\n')
+    _sys.exit(2)
+if __name__ != '__main__' and _os.environ.get('ALLOW_LEGACY_BUILD') != '1':
+    # launches.py imports templates from this module; block that path too.
+    raise SystemExit('DO NOT RUN: generates pre-Maisonfav site; live HTML is hand-maintained since v11, see README')
+# ---------------------------------------------------------------------------------
 """Solid Homes Kasane redesign: builds every page from the crawled WordPress JSON
 (/workspace/crawl) through new templates. Text is reused word for word; old markup,
 classes and inline styles are discarded."""
@@ -347,7 +360,7 @@ def foot():
 {col('Guides',[('property-guides','Buying Property'),('upgrade-property-singapore','Upgrading'),('new-launch-singapore','New Launches'),('property-investment-singapore','Investment')])}
 {col('Explore',[('area-guides','Area Guides'),('school-guides','School Guides'),('mrt-guides','MRT Guides')])}
 {col('Connect',[('about-us','About Emmeline'),('contact-us','Contact'),('privacy-policy','Privacy Policy')])}</div>
-<p class="k-cea">Emmeline Koh, PropNex Realty Pte. Ltd. (L3008022J) · <a href="tel:+6582754135">8275 4135</a> · <a href="mailto:solidhomesbyemmeline@gmail.com">solidhomesbyemmeline@gmail.com</a></p>
+<p class="k-cea">Emmeline Koh, PropNex Realty Pte. Ltd. · <a href="tel:+6582754135">8275 4135</a> · <a href="mailto:solidhomesbyemmeline@gmail.com">solidhomesbyemmeline@gmail.com</a></p>
 {DISC}
 <p class="k-rights">ALL RIGHTS RESERVED. 2026. Crafted and Designed by BK Han.</p>
 </footer>

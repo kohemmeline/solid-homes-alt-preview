@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# --- DO NOT RUN guard (25 Dec 2026): launches.py regenerates the upcoming-launch pages and the
+# /upcoming-launches/ hub from its own templates (old logo path, drops post-processing such as
+# canonical/JSON-LD until postprocess runs). Live HTML is hand-maintained since v11. See DO-NOT-RUN.md.
+import os as _os
+if __name__ == '__main__' and _os.environ.get('ALLOW_LEGACY_BUILD') != '1':
+    raise SystemExit('DO NOT RUN: generates pre-Maisonfav site; live HTML is hand-maintained since v11, see README')
 """Upcoming launches: generates one page per upcoming project / awarded site, the /upcoming-launches/ hub,
 adds the early-registration form to existing upcoming pages, and adds 'Upcoming Launches' to the nav.
 Data: launches/launches.json. Idempotent. Run after build.py, before postprocess.py."""
