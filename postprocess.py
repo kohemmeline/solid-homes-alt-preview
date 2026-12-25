@@ -10,7 +10,7 @@ D=sys.argv[1] if len(sys.argv)>1 else os.path.dirname(os.path.abspath(__file__))
 S='https://emmelinekoh.sg'
 AGENT={"@context":"https://schema.org","@type":"RealEstateAgent","@id":S+"/#agent",
  "name":"Emmeline Koh – PropNex Realty Pte. Ltd.","url":S+"/","telephone":"+6582754135",
- "email":"solidhomesbyemmeline@gmail.com","description":"Emmeline Koh – Your Trusted Singapore Property Advisor. In Singapore real estate since 2004. CEA Reg. No. R045542G.",
+ "email":"solidhomesbyemmeline@gmail.com","description":"Emmeline Koh – Your Trusted Singapore Property Advisor. In Singapore real estate since 2004.",
  "areaServed":{"@type":"Country","name":"Singapore"},
  "parentOrganization":{"@type":"Organization","name":"PropNex Realty Pte. Ltd.","identifier":"L3008022J"},
  "sameAs":["https://www.linkedin.com/in/emmelinekoh","https://www.instagram.com/emmelinekoh","https://www.tiktok.com/@emmelinekoh"]}

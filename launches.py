@@ -15,7 +15,7 @@ CSS=f'<link rel="stylesheet" href="{BASE}/launches.css">'
 JS=f'<script src="{BASE}/reg.js" defer></script>'
 IMGNOTE="<p class=\"imgnote rv\">All images are artist's impressions.</p>"
 def consent(proj):
-    return (f'<label class="chk"><input type="checkbox" name="pdpa_consent" value="yes" required> <span>I consent to Emmeline Koh (CEA R045542G), PropNex Realty Pte. Ltd., '
+    return (f'<label class="chk"><input type="checkbox" name="pdpa_consent" value="yes" required> <span>I consent to Emmeline Koh, PropNex Realty Pte. Ltd., '
             f'collecting and using my name, mobile and email to contact me by phone, SMS, WhatsApp or email about {E(proj)}, including brochures, preview dates and price lists. '
             f'I can withdraw my consent anytime by messaging 8275 4135 or emailing solidhomesbyemmeline@gmail.com. See the <a href="{BASE}/privacy-policy/">Privacy Policy</a>.</span></label>')
 def form(current=None):

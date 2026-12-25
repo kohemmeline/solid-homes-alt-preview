@@ -347,7 +347,7 @@ def foot():
 {col('Guides',[('property-guides','Buying Property'),('upgrade-property-singapore','Upgrading'),('new-launch-singapore','New Launches'),('property-investment-singapore','Investment')])}
 {col('Explore',[('area-guides','Area Guides'),('school-guides','School Guides'),('mrt-guides','MRT Guides')])}
 {col('Connect',[('about-us','About Emmeline'),('contact-us','Contact'),('privacy-policy','Privacy Policy')])}</div>
-<p class="k-cea">Emmeline Koh, CEA R045542G, PropNex Realty Pte. Ltd. (L3008022J) · <a href="tel:+6582754135">8275 4135</a> · <a href="mailto:solidhomesbyemmeline@gmail.com">solidhomesbyemmeline@gmail.com</a></p>
+<p class="k-cea">Emmeline Koh, PropNex Realty Pte. Ltd. (L3008022J) · <a href="tel:+6582754135">8275 4135</a> · <a href="mailto:solidhomesbyemmeline@gmail.com">solidhomesbyemmeline@gmail.com</a></p>
 {DISC}
 <p class="k-rights">ALL RIGHTS RESERVED. 2026. Crafted and Designed by BK Han.</p>
 </footer>
@@ -386,7 +386,7 @@ def calculator(p):
     hero={'eye':[inline(eye)],'title':inline(h2),'lead':[inline(lead)],'img':BASE+'/assets/img/olive-lounge.webp','ctas':[('cta','#calc','See my estimate',True)]}
     h2.decompose(); eye.decompose(); lead.decompose()
     body=f'''{r_hero(hero,'calc','calculator','')}<section class="sec light calc" id="calc"><div class="sec-in"><div class="sh"><p class="lab rv">01 · Your numbers</p>{split_h('Run the numbers','h2','rv')}</div>
-<div class="calc-wrap">{str(root)}</div>{('<div class="calc-disc">'+inline(disc)+'</div>') if False else ''}<div class="calc-disc">{str(disc).replace(' class="disc"','')}</div></div></section>
+<div class="calc-wrap">{str(root)}</div></div></section>
 <script>{scr}</script>'''
     return body
 def render(p,isPost):
