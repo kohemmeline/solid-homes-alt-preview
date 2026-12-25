@@ -10,3 +10,201 @@
 .upd{border-left:3px solid var(--gd);padding:14px 18px;margin:0 0 24px}
 .srcs{font-size:13px;opacity:.85}.srcs a{word-break:break-word}
 .lstat{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gd)}
+
+/* ===== Maisonfav v8 (preview, 25 Dec 2026): inner-page bodies in Olive & Clay v1.4 =====
+   Parchment #F2EFE6 · Soft Clay #B88975 · Deep Olive #343D32 · Sage #A3A38D (borders/tags only) · Charcoal #262A26
+   Playfair Display headings · Inter body · IBM Plex Mono labels. Visual only: no copy changes; heading case kept. */
+:root{--oc-parch:#F2EFE6;--oc-parch2:#EAE6DA;--oc-clay:#B88975;--oc-olive:#343D32;--oc-sage:#A3A38D;--oc-ink:#262A26;
+--oc-line:#A3A38D80;--oc-serif:'Playfair Display',Georgia,serif;--oc-mono:'IBM Plex Mono',ui-monospace,monospace;--oc-muted:#4d534a}
+body{background:var(--oc-parch)}
+.pg{background:var(--oc-parch);color:var(--oc-ink);font-family:Inter,system-ui,sans-serif}
+
+/* hero / page header: text on parchment, photo beside it (below on small screens); no dark overlay, no gradient */
+.phero{background:var(--oc-parch);color:var(--oc-ink);min-height:0;padding:clamp(112px,12vw,150px) var(--pad) clamp(36px,5vw,64px);border-bottom:1px solid var(--oc-line);overflow:visible}
+.phero::before{display:none}
+.phero:has(.phero-bg){display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,4.5vw,72px);align-items:center}
+.phero .phero-bg{position:relative;inset:auto;transform:none;z-index:0;order:2;width:100%;aspect-ratio:4/3;border-radius:4px;background-position:center}
+.phero-in{max-width:760px}
+.phero .mega,.mega{color:var(--oc-ink);font-size:clamp(38px,5.6vw,84px);line-height:1.04;margin:0 0 22px}
+.phero--article .mega,.phero--split .mega{font-size:clamp(36px,5vw,72px)}
+.phero--project .mega{font-size:clamp(40px,6.4vw,96px)}
+.phero .lead{color:#3b403a;font-weight:400}
+.phero .lead a{color:var(--oc-olive);text-decoration:underline;text-decoration-color:var(--oc-clay);text-underline-offset:3px}
+.scroll-cue{display:none}
+.phero--plain{padding-bottom:clamp(36px,5vw,64px)}
+@media (max-width:900px){
+  .phero:has(.phero-bg){grid-template-columns:1fr;gap:28px}
+  .phero .phero-bg{aspect-ratio:16/10}
+}
+@media (max-width:560px){.phero{padding-top:96px}}
+
+/* headings + labels */
+.dh,.mega,blockquote,.st b,.big,#ekc legend,.pg--legal h1,.pg--legal h2{font-family:var(--oc-serif)}
+.card h3{font-family:var(--oc-serif)!important}
+.dh{line-height:1.06;letter-spacing:-.01em}
+h2.dh{font-size:clamp(32px,4.6vw,64px)}
+.dh .o,.mega .o,.light .dh .o,.dark .dh .o,.mega .o{-webkit-text-stroke:0 currentColor;color:inherit}
+.lab,.card .tag,.follow .tag,.lstat,.tbl th,.pg-updated,.hub-count{font-family:var(--oc-mono);font-weight:400}
+.lab{color:var(--oc-olive);letter-spacing:.2em;font-size:12px}
+.sec h3,.sec h4,.sec h5{color:var(--oc-ink);font-weight:600}
+.dark h3,.dark h4,.dark h5{color:var(--oc-parch)}
+
+/* sections: parchment, alternating warm parchment; every 4th section a deep-olive band (flat, no gradient) */
+.sec{padding:clamp(56px,8vw,120px) var(--pad)}
+.sec.light{background:var(--oc-parch);color:var(--oc-ink)}
+.sec.dark{background:var(--oc-parch2);color:var(--oc-ink)}
+.sec.dark:nth-of-type(4n){background:var(--oc-olive);color:var(--oc-parch)}
+.dark p{color:inherit}
+.sec.dark:not(:nth-of-type(4n)) h3,.sec.dark:not(:nth-of-type(4n)) h4,.sec.dark:not(:nth-of-type(4n)) h5{color:var(--oc-ink)}
+.sec.dark:nth-of-type(4n) .lab,.sec.dark:nth-of-type(4n) h3,.sec.dark:nth-of-type(4n) h4{color:var(--oc-parch)}
+.sec a:not(.btn):not(.card){text-decoration-color:var(--oc-clay)}
+.dark:nth-of-type(4n) a:not(.btn):not(.card){text-decoration-color:var(--oc-clay)}
+.art{background:var(--oc-parch)}
+.art-body .sec-in>p:first-of-type::first-letter{font-family:var(--oc-serif);color:var(--oc-olive)}
+
+/* buttons: olive, 3px radius, mono label */
+.btn{border-radius:3px;font-family:var(--oc-mono);font-weight:500;letter-spacing:.14em;border-color:var(--oc-olive)}
+.btn.gold{background:var(--oc-olive);color:var(--oc-parch)!important;border-color:var(--oc-olive)}
+.btn.gold:hover{background:#262c25;border-color:#262c25}
+.btn.ghost{background:transparent;color:var(--oc-ink)!important;border-color:var(--oc-olive)}
+.btn.ghost:hover{background:var(--oc-olive);border-color:var(--oc-olive);color:var(--oc-parch)!important}
+.dark:nth-of-type(4n) .btn.gold{background:var(--oc-parch);color:var(--oc-olive)!important;border-color:var(--oc-parch)}
+.dark:nth-of-type(4n) .btn.gold:hover{background:#fff;border-color:#fff}
+.dark:nth-of-type(4n) .btn.ghost{color:var(--oc-parch)!important;border-color:var(--oc-parch)}
+.dark:nth-of-type(4n) .btn.ghost:hover{background:var(--oc-parch);color:var(--oc-olive)!important}
+.tlink{border-bottom-color:var(--oc-clay)}
+
+/* lists, quotes */
+.lst li{border-bottom-color:var(--oc-line)}
+.lst li::before{background:var(--oc-clay)}
+ol.lst li::before{color:var(--oc-olive);font-family:var(--oc-mono)}
+.dark:nth-of-type(4n) ol.lst li::before{color:var(--oc-parch)}
+blockquote{border-left:2px solid var(--oc-clay);line-height:1.2}
+
+/* callouts, disclaimers, notes */
+.callout{background:var(--oc-parch2);border:1px solid var(--oc-line);border-left:3px solid var(--oc-clay);border-radius:0 4px 4px 0}
+.callout::before{display:none}
+.callout>p:first-child{color:var(--oc-olive);font-family:var(--oc-mono);font-weight:400;letter-spacing:.2em}
+.dark:nth-of-type(4n) .callout{background:#2c342b;border-color:#A3A38D66;border-left-color:var(--oc-clay)}
+.dark:nth-of-type(4n) .callout>p:first-child{color:var(--oc-parch)}
+.upd{border-left-color:var(--oc-clay);background:var(--oc-parch2)}
+.imgnote{color:#5f6560}
+.legal-note{color:inherit}
+
+/* stats + key facts */
+.stats{border-top:1px solid var(--oc-line)}
+.st{border-right-color:var(--oc-line)}
+.st b{color:var(--oc-olive)}
+.dark:nth-of-type(4n) .st b{color:var(--oc-parch)}
+.st span{font-family:var(--oc-mono);letter-spacing:.14em}
+.kv div{border-bottom-color:var(--oc-line)}
+.kv dt{font-family:var(--oc-mono);opacity:1;color:var(--oc-muted)}
+.dark:nth-of-type(4n) .kv dt{color:#D9D6CC}
+
+/* cards */
+.card{background:var(--oc-parch);border:1px solid var(--oc-line);border-radius:4px;color:var(--oc-ink)}
+.sec.light .card{background:var(--oc-parch2)}
+.dark .card{background:var(--oc-parch);color:var(--oc-ink)}
+.card h3{line-height:1.15!important;letter-spacing:0!important}
+.card .tag{color:var(--oc-ink);border-color:var(--oc-sage);border-radius:2px}
+.card .arr{color:var(--oc-olive)}
+a.card:hover,.dark a.card:hover{background:#e3dfd2;color:var(--oc-ink)}
+
+/* imagery */
+.band::after,.gal figure::after{display:none}
+.band figcaption,.gal figcaption{position:static;color:var(--oc-muted);font-family:var(--oc-mono);padding:8px 0 0;max-width:none}
+.band{height:auto;overflow:visible}
+.band img{position:static;inset:auto;height:auto;width:100%;aspect-ratio:16/9;object-fit:cover;transform:none!important;border-radius:4px}
+.gal figure{background:var(--oc-parch2);border-radius:4px;overflow:visible}
+.gal img{border-radius:4px}
+
+/* tables */
+.tbl{border-top:2px solid var(--oc-olive)}
+.tbl th{color:var(--oc-olive);letter-spacing:.14em}
+.tbl td{border-bottom-color:var(--oc-line)}
+.tbl tr:hover td{background:#B8897514}
+.dark:nth-of-type(4n) .tbl{border-top-color:var(--oc-parch)}
+.dark:nth-of-type(4n) .tbl th{color:var(--oc-parch)}
+
+/* FAQ */
+.faq,.faq details{border-color:var(--oc-line)}
+.faq summary{font-weight:500;font-family:Inter,sans-serif}
+.faq summary::after{color:var(--oc-olive)}
+.dark:nth-of-type(4n) .faq summary::after{color:var(--oc-parch)}
+
+/* toc & progress */
+.toc li{border-bottom-color:var(--oc-line)}
+.toc a::before{color:var(--oc-olive);font-family:var(--oc-mono)}
+.toc--bar{background:var(--oc-parch);border-bottom:1px solid var(--oc-line)}
+.toc--bar a{color:var(--oc-ink)}
+.prog i{background:var(--oc-clay)}
+
+/* hub search */
+.hub-search input{border-bottom-color:var(--oc-olive);color:var(--oc-ink)}
+.hub-search input:focus{border-color:var(--oc-clay)}
+
+/* forms */
+.mform label,.reg legend{font-family:var(--oc-mono);letter-spacing:.14em}
+.mform input,.mform select,.mform textarea{font:400 16px Inter,sans-serif;color:var(--oc-ink);background:#fff;border:1px solid var(--oc-sage);border-radius:2px;padding:12px}
+.mform select option{color:var(--oc-ink)}
+.mform input:focus,.mform select:focus,.mform textarea:focus{border-color:var(--oc-olive);outline:2px solid var(--oc-olive);outline-offset:1px}
+.dark:nth-of-type(4n) .mform input,.dark:nth-of-type(4n) .mform select,.dark:nth-of-type(4n) .mform textarea{color:var(--oc-ink)}
+.chk input{accent-color:var(--oc-olive)}
+.reg .plist{border-bottom-color:var(--oc-sage)}
+.reg-msg[data-ok]{color:var(--oc-olive)}
+.dark:nth-of-type(4n) .reg-msg[data-ok]{color:var(--oc-parch)}
+.big,.big a{color:var(--oc-olive)}
+.dark:nth-of-type(4n) .big,.dark:nth-of-type(4n) .big a{color:var(--oc-parch)}
+.follow .fl{border-color:var(--oc-line);border-radius:3px}
+.follow .fl:hover{background:var(--oc-parch2)}
+.follow .fl:focus-visible{outline-color:var(--oc-olive)}
+.follow .fl-ic,.follow .fl-arr{color:var(--oc-olive)}
+.follow .tag{color:var(--oc-ink);border-color:var(--oc-sage);border-radius:2px}
+
+/* calculator */
+#ekc fieldset{border-top-color:var(--oc-line)}
+#ekc input,#ekc select{color:var(--oc-ink);background:#fff;border:1px solid var(--oc-sage);border-radius:2px;padding:10px 12px}
+#ekc input:focus,#ekc select:focus{border-color:var(--oc-olive)}
+#ekc .btn{background:var(--oc-olive);color:var(--oc-parch);border-color:var(--oc-olive)}
+#ekc .btn.gold{background:var(--oc-olive);color:var(--oc-parch);border-color:var(--oc-olive)}
+#ekc-out{background:var(--oc-olive);color:var(--oc-parch);border-radius:4px}
+#ekc td,#ekc th{border-bottom-color:#A3A38D66}
+
+/* Thomson Reserve bespoke blocks (inline styles recoloured) */
+.pg--thomson .tr-quick{border-color:var(--oc-line);border-left:3px solid var(--oc-clay);background:var(--oc-parch2)}
+.pg--thomson .tr-quick .tr-label{color:var(--oc-olive);font-family:var(--oc-mono);font-weight:500}
+.pg--thomson .tr-body h2.dh{line-height:1.1}
+.pg--thomson .tr-body .sec.light p,.pg--thomson .tr-body .sec.light li,.pg--thomson .tr-body .sec.light td,.pg--thomson .tr-body .sec.light summary{color:var(--oc-ink)}
+.pg--thomson .tr-body .sec.dark p,.pg--thomson .tr-body .sec.dark li,.pg--thomson .tr-body .sec.dark td,.pg--thomson .tr-body .sec.dark summary{color:var(--oc-ink)}
+.pg--thomson .tr-body .sec.dark:nth-of-type(4n) p,.pg--thomson .tr-body .sec.dark:nth-of-type(4n) li,.pg--thomson .tr-body .sec.dark:nth-of-type(4n) td,.pg--thomson .tr-body .sec.dark:nth-of-type(4n) summary{color:var(--oc-parch)}
+.pg--thomson .tr-body .sec.light th,.pg--thomson .tr-body .sec.dark th{color:var(--oc-olive)}
+.pg--thomson .tr-body .sec.dark:nth-of-type(4n) th{color:var(--oc-parch)}
+.bal{background:var(--oc-parch2)!important;color:var(--oc-ink)!important;border-top-color:var(--oc-clay)!important}
+.bal h2,.bal .asof{color:var(--oc-olive)!important}
+.bal th{background:var(--oc-olive)!important;color:var(--oc-parch)!important}
+.bal td{border-bottom-color:var(--oc-line)!important}
+
+/* legal page */
+.pg--legal h1{font-weight:400;font-size:clamp(36px,5vw,64px);line-height:1.06;color:var(--oc-ink)}
+.pg--legal h2{font-weight:400;font-size:clamp(24px,2.6vw,32px);color:var(--oc-ink)}
+
+/* ===== Maisonfav v9 (preview, 25 Dec 2026): Checker v8 fixes ===== */
+/* two-part h2: first part in Olive & Clay Charcoal instead of old #1E1E1E */
+.light .dh .s,.dh .s{color:var(--oc-ink)}
+.dark:nth-of-type(4n) .dh .s{color:var(--oc-parch)}
+/* drop cap: no longer on the category / read-time label; on the first real body paragraph */
+.art-body .sec-in>p:first-of-type::first-letter{font-family:inherit;float:none;font-size:inherit;line-height:inherit;padding:0;color:inherit}
+.art-body .sec-in>.callout + p::first-letter,
+.art-body>#s1:not(:has(>.sec-in>.callout + p)) + #s2:has(>.sec-in>.sh + p)>.sec-in>.sh + p::first-letter,
+.art-body>#s1:not(:has(>.sec-in>.callout + p)) + #s2:not(:has(>.sec-in>.sh + p)) + #s3:has(>.sec-in>.sh + p)>.sec-in>.sh + p::first-letter,
+.art-body>#s1:not(:has(>.sec-in>.callout + p)) + #s2:not(:has(>.sec-in>.sh + p)) + #s3:not(:has(>.sec-in>.sh + p)) + #s4:has(>.sec-in>.sh + p)>.sec-in>.sh + p::first-letter{font-family:var(--oc-serif);float:left;font-size:4.2em;line-height:.85;padding:4px 10px 0 0;color:var(--oc-olive)}
+/* visible focus outline on calculator, hub search, gate and other fields */
+.pg input:focus-visible,.pg select:focus-visible,.pg textarea:focus-visible,.hub-search input:focus-visible,#ekc input:focus-visible,#ekc select:focus-visible,#ekc-gate input:focus-visible{outline:2px solid var(--oc-olive);outline-offset:2px}
+.dark:nth-of-type(4n) input:focus-visible,.dark:nth-of-type(4n) select:focus-visible,.dark:nth-of-type(4n) textarea:focus-visible{outline-color:var(--oc-parch)}
+.pg input[type=checkbox]:focus-visible,.pg input[type=radio]:focus-visible{outline-offset:2px}
+
+/* ===== Maisonfav v10c (preview, 25 Dec 2026): drop cap on the first real intro paragraph of each article =====
+   site.js adds .oc-drop to that paragraph (first body <p> after the Quick Answer callout that is not a table note,
+   a bold-only sub-heading, a legal note or a bullet line). Without JS, the v9 :has() rules above still apply. */
+.art-body.oc-drop-js p::first-letter{font-family:inherit!important;float:none!important;font-size:inherit!important;line-height:inherit!important;padding:0!important;color:inherit!important}
+.art-body.oc-drop-js p.oc-drop::first-letter{font-family:var(--oc-serif)!important;float:left!important;font-size:4.2em!important;line-height:.85!important;padding:4px 10px 0 0!important;color:var(--oc-olive)!important}
